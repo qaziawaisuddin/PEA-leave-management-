@@ -1,0 +1,5 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="100" cy="100" r="96" fill="#146B43" stroke="#C9A227" stroke-width="4"/>
+  <text x="100" y="95" font-family="Georgia, serif" font-size="42" font-weight="700" fill="#ffffff" text-anchor="middle">PEA</text>
+  <text x="100" y="125" font-family="Arial, sans-serif" font-size="13" letter-spacing="1" fill="#E8F0EB" text-anchor="middle">DUBAI</text>
+</svg>
